@@ -1,4 +1,4 @@
-name: Publish LifeOS
+name: Publish Liftoff
 on:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extract public application files
-        run: unzip -q lifeos-web-release.zip -d public
+        run: unzip -q liftoff-web-release.zip -d public
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
